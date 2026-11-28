@@ -1,0 +1,24 @@
+Build + submit make.fun bounty entry — NEWS-IMAGE 27 NOVEMBER 2026.
+
+Competition: news-image-20261127 — "Sum up 27 November's world news in one image". $100 escrowed. Entries close 2026-11-29T00:00:00Z = 29 Nov 07:00 WIB. Account: @bloomsx (already connected; API key in ~/.makefun/credentials).
+
+READ FIRST: ~/workspace/custom-skills/makefun_bounty_submission/SKILL.md — follow it exactly, especially the news-image sections (breadth floor, self-grade, dev rating is not a ranking signal) and the sealed-recording / parent-session rules. Verify sessions with bundle --dry-run before submitting.
+
+Steps:
+1. Download a FRESH kit: cd ~/workspace/makefun && curl -sSL "https://make.fun/c/news-image-20261127/kit" | tar xz → news-image-20261127-kit/. Verify with node cli/makefun.mjs status (no level warning).
+2. Research 27 Nov 2026 world news (NOT 28 Nov): the day's 5 most consequential stories from at least 2 independent source lists; date-check every story to 27 Nov and drop anything from the day before.
+3. Build the entry FRESH in ~/workspace/makefun/news-image-20261127/ — write every file yourself in this build session. NEVER copy a file (draw script, main script, README, self-grade) from any earlier news-image entry. Work from the finished image + story data only if rebuilding.
+4. Requirements: at least 40 verified stories across 6-7 regions and 5+ fields; UTC timeline strip; explicit date-checked line; region + field labels on every section; at least 10 drawn/illustrated panels or a world map. Downscale finished PNG to 300px wide and confirm every headline still readable.
+5. Self-grade on the judge's criteria in order (0-100): day-naming + all stories date-checked is a gate (fail = rebuild); breadth 40pts ships only at 35+; readability 15pts ships only at 12+; faithfulness 10, craft 10. Ship ONLY at 80+ total with breadth 35+.
+6. Local judge preview BEFORE submitting (Asep = Gemini judge primary via ~/workspace/custom-connectors/custom.gemini/bin/gemini.py; Jamal = Nemotron via OpenRouter backup). Submit only if the preview clearly passes.
+7. Submit via the kit CLI; verify the submission status (id + checked/passed). Record a calibration line in ~/workspace/makefun/news-image-calibration.md (date, story count, dev rate, W/D/L, rival-games, final rank, field size — fill what is known).
+
+Report back to me: kit level, story count/regions/fields, self-grade breakdown, judge preview result, submission id + status (or the exact reason it was not submitted). Work in English for files; report to me in English, I will translate for the user.
+
+---
+
+Follow-up (same task, support research):
+
+Support research is ready for you: ~/workspace/makefun/support/news-20261127-stories.md — 55 verified stories, all date-checked to Fri 27 Nov 2026, across 7 regions and 11 fields, with a UTC timeline strip and per-story source URLs, plus the top 5 most consequential. Use it as your story base (you may add/verify more, but do not use fewer than 40).
+
+Read the flags in that file before drawing: story #1's strike was Thu 26 Nov per CENTCOM (only the public confirmation + Iran's response are 27 Nov) — frame it that way. The "Flagged / excluded" section lists 14 items reported on 27 Nov but that happened earlier — do NOT use them as 27 Nov stories. Four items are listed as not verified — verify them yourself before using, or leave them out.
